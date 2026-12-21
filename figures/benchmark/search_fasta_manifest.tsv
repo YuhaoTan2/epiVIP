@@ -1,0 +1,21 @@
+cohort	path_relative_to_fasta_root	download
+EDGE	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)
+MCP	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)
+aml	aml/PXD018542/selected/12H172/12H172_PP_EREs_uploaded_file_id_748.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2021/03/PXD018542/12H172_PP_EREs_uploaded_file_id_748.fasta
+aml	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)
+blcl	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)
+hipmhc	EDGE/fasta/uniprotkb_taxonomy_id_9606_2024_01_11.fasta	epivip_benchmark_reference_fastas.zip (Zenodo)
+lung	lung/SEARCH/SEARCH_non-canonical HLA-I/C3N-02672.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/03/PXD034772/SEARCH.zip
+meki	EDGE/fasta/uniprotkb_taxonomy_id_9606_2024_01_11.fasta	epivip_benchmark_reference_fastas.zip (Zenodo)
+oc	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)
+oc2	oc2/PXD014062/selected/HGSC1/oc2.7__oc2PP107_id_157.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/oc2.7__oc2PP107_id_157.fasta
+oc2	oc2/PXD014062/selected/HGSC2/oc4.7__oc4PP108_id_160.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/oc4.7__oc4PP108_id_160.fasta
+oc2	oc2/PXD014062/selected/HGSC3/oc6.7__oc6PP109_id_163.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/oc6.7__oc6PP109_id_163.fasta
+oc2	oc2/PXD014062/selected/HGSC4/11326Vd_1700_4__PP239_id_280.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/11326Vd_1700_4__PP239_id_280.fasta
+oc2	oc2/PXD014062/selected/HGSC5/682_16T_6__PP237_id_274.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/682_16T_6__PP237_id_274.fasta
+oc2	oc2/PXD014062/selected/HGSC6/678_17T_5__PP241_id_288.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/678_17T_5__PP241_id_288.fasta
+oc2	oc2/PXD014062/selected/OV606/OV606FG_4__PPuniqID_id_204.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/OV606FG_4__PPuniqID_id_204.fasta
+oc2	oc2/PXD014062/selected/OV633/OV633ascites_10_PPUniqID_id_200.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/OV633ascites_10_PPUniqID_id_200.fasta
+oc2	oc2/PXD014062/selected/OV642/OV642_CD45-Ascites_8__PPuniqID_id_206.fasta	https://ftp.pride.ebi.ac.uk/pride/data/archive/2020/02/PXD014062/OV642_CD45-Ascites_8__PPuniqID_id_206.fasta
+pccar	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)
+sysmhc65_tumor	reference/Uniprot/2024-01-30-decoys-isoforms-contam-UP000005640.fas	epivip_benchmark_reference_fastas.zip (Zenodo)

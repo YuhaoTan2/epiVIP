@@ -1,0 +1,54 @@
+{
+  "ranking_rule": "Descending arithmetic mean within-sample Spearman correlation across the 45 original test sample/condition measurements; fixed globally across all benchmark figures and tables.",
+  "pMHC_measurements": 31178,
+  "methods": [
+    {
+      "rank": 1,
+      "id": "epiVIP",
+      "label": "epiVIP",
+      "mean_Spearman": 0.3307122889522247
+    },
+    {
+      "rank": 2,
+      "id": "Linear_all_lengths",
+      "label": "Linear",
+      "mean_Spearman": 0.1421221318807463
+    },
+    {
+      "rank": 3,
+      "id": "expression",
+      "label": "Expression",
+      "mean_Spearman": 0.07688441390438942
+    },
+    {
+      "rank": 4,
+      "id": "HLAthena_MSiCE_negative_percentile",
+      "label": "HLAthena MSiCE",
+      "mean_Spearman": 0.04118426522654761
+    },
+    {
+      "rank": 5,
+      "id": "BigMHC_EL",
+      "label": "BigMHC EL",
+      "mean_Spearman": 0.028406287705692736
+    },
+    {
+      "rank": 6,
+      "id": "MHCflurry2_presentation_with_flanks_occurrence_mean",
+      "label": "MHCflurry presentation",
+      "mean_Spearman": 0.024457784723059074
+    },
+    {
+      "rank": 7,
+      "id": "NetMHCpan_EL_inverse_rank",
+      "label": "NetMHCpan EL",
+      "mean_Spearman": 0.007681406470232568
+    },
+    {
+      "rank": 8,
+      "id": "NetMHCpan_BA_negative_rank",
+      "label": "NetMHCpan BA",
+      "mean_Spearman": -0.03554606791775746
+    }
+  ]
+}

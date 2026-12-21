@@ -2,16 +2,21 @@
 
 This repository contains the source code for **epiVIP**, a transformer-based framework for predicting within-sample HLA-I peptide abundance ranks. The code supports both model inference and training.
 
+See [Figure reproduction](figures/README.md) for the command and source inputs for each figure.
+
 ## Environment setup
 
-We recommend using a Conda environment:
+We recommend an isolated Python 3.10 environment. The following setup installs the model and figure dependencies for CPU inference:
 
 ```bash
-conda create -n epiVIP python=3.10 -y
+conda create -n epiVIP python=3.10 pip -y
 conda activate epiVIP
-conda install -y -c conda-forge "numpy<2" pandas scipy scikit-learn matplotlib biopython tqdm
-pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
+python -m pip install -r figures/requirements.txt
+python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip check
 ```
+
+For training or inference on a compatible NVIDIA GPU, replace the PyTorch installation command with `python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118`.
 
 # epiVIP Prediction
 
@@ -25,7 +30,7 @@ pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
 | `GENE_NAME` | Source gene symbol |
 | `HLA_MIN` | Best-matching HLA allele (e.g., `HLA-A02:01`) |
 | `HLA_MIN_RANK` | netMHCpan EL rank for `HLA_MIN` |
-| `SAMPLE_NAME` | Sample identifier |
+| `SAMPLE_NAME` | Sample identifier (defaults to `sample` if omitted) |
 | `RNALIST_INDEX` | RNA matrix lookup ID (defaults to `SAMPLE_NAME` if not provided) |
 
 ### Prediction outputs
@@ -38,7 +43,7 @@ pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
 | `Visibility_ref` | Normalized abundance percentile (`Rank / Ref_num`) |
 
 See examples in:
-- `example_data/neoantigen_example_with_hla.tsv`
+- `example_data/neoantigen_example.tsv`
 - `example_data/evaluation_example.tsv`
 
 ## 2. Preparing `HLA_MIN`
@@ -153,7 +158,7 @@ The resulting `reference_peptides.tsv` can be reused across samples.
 
 ```bash
 python application/epivip_predict.py \
-  --input-file example_data/neoantigen_example_with_hla.tsv \
+  --input-file example_data/neoantigen_example.tsv \
   --reference-file example_data/reference_peptides.tsv \
   --hla HLA-A11:01,HLA-A23:01,HLA-B35:01,HLA-B56:04,HLA-C01:02,HLA-C04:01 \
   --rna-matrix example_data/neoantigen_rna.tsv \
@@ -181,20 +186,41 @@ python application/epivip_predict.py \
 
 Download the processed training and test datasets from:
 
-https://doi.org/10.5281/zenodo.18611575
+https://doi.org/10.5281/zenodo.25466642
 
-Copy the downloaded files into:
+Extract the training and test archive into `data/training/`.
 
+```bash
+unzip epiVIP_training.zip -d data
+mv data/training_open_access data/training
 ```
-data/training/
+
+The full training split also requires the controlled-access lung RNA expression data. Obtain `All_Samples_Quantifications.txt` as described in the [figure reproduction guide](figures/README.md) and generate the gene-level TPM matrix in the training data directory.
+
+```bash
+python -m figures.benchmark.lung_rna \
+  --quantifications /path/to/All_Samples_Quantifications.txt \
+  --output data/training/lung/lung_genename_nolog.tsv
 ```
 
 ## 2. Run training
 
+Train epiVIP using the model architecture and hyperparameters used for the released checkpoints.
+
 ```bash
-python training/train_V3.py \
+python -u training/train_V3.py \
   --base-dir . \
-  --model_name demo_run
+  --model_name WholeCompare_v3_0305fpnew_morevalid \
+  --model WholeCompare_v3 \
+  --split_method dda0305 \
+  --lr 1e-4 \
+  --batch_size 256 \
+  --weight_decay 1e-6 \
+  --pep_counts_colname PEP_NORMSET5 \
+  --useori \
+  --diff 0 \
+  --diff_valid 0.5 \
+  --patient 100
 ```
 
 ### Training outputs

@@ -17,3 +17,8 @@ dl_logs/
 dl_models/
 __pycache__
 *.pyc
+# Keep downloaded data and generated plots outside Git.
+/*.zip
+/*.sif
+figures/inputs/
+model/benchmark/

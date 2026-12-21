@@ -172,6 +172,10 @@ def dataset_split_v3(dataset_name, use_type=["Tumor"], use_sample_solid=["Solid"
     # Load summary file
     if use_fp and (dataset_name not in ["lung", "hipmhc", "meki"]):
         summary_ori = pd.read_table(dataset_data_dir(dataset_name) / "summary_data_split_fp.tsv")
+        if dataset_name == "MCP":
+            # Use the MCP assignments of the released epiVIP training split.
+            mcp_roles = {"A375": "Test", "A375_EV": "Test", "14T": "Train"}
+            summary_ori["Split"] = summary_ori["Sample"].map(mcp_roles).fillna(summary_ori["Split"])
     else:
         summary_ori = pd.read_table(dataset_data_dir(dataset_name) / "summary_data_split_v3.tsv")
     

@@ -1,0 +1,16 @@
+cohort	cohort_label	N_sample_conditions	N_finite	strict_unseen_pMHC	held_pMHC_measurements
+sysmhc65_tumor	Tumor/benign liver	42	41	5301	44432
+hipmhc	"Cell lines
+(Test-3 subset)"	5	5	1246	12660
+oc2	"Ovarian
+(Test-2 subset)"	9	9	2011	32561
+pccar	"Neuroblastoma
+(Test-2 subset)"	10	10	1706	24445
+blcl	B-lymphoblastoid cells	18	18	9206	88413
+oc	"Ovarian
+(Training cohort)"	14	14	2213	29586
+MCP	MCP melanoma-dominated	24	24	13983	144112
+lung	Lung tumor/normal	39	39	179575	715163
+aml	AML	18	18	2283	32681
+EDGE	EDGE mixed tissues	72	71	25785	202721
+sysmhc24_cell_line	Monoallelic HLA cells	94	94	88587	233223

@@ -1,0 +1,18 @@
+cohort	proteomics	rna	rna_access	pmid
+lung	ProteomeXchange: PXD034772	EGA: EGAS00001006298	Controlled	37127787
+sysmhc24_cell_line	MassIVE: MSV000084172, MSV000080527	GEO: GSE131267	Open	31844290
+EDGE	MassIVE: MSV000082648	Supplementary Table	Open	30556813
+MCP	ProteomeXchange: PXD034788	ENA: PRJEB53723	Open	36828127
+blcl	ProteomeXchange: PXD004023	NCBI bioproject: PRJNA286122	Open	27841757
+sysmhc7_cell_line	ProteomeXchange: PXD003790	GEO: GSE80137	Open	27412690
+sysmhc65_tumor	ProteomeXchange: PXD013057	figshare: https://figshare.com/s/c02d184d8f55a813456a	Open	31039795
+aml	ProteomeXchange: PXD018542	GEO:GSE147524	Open	33740418
+oc2	ProteomeXchange: PXD014062	GEO: GSE131880	Open	32047025
+oc	ProteomeXchange: PXD007635	NCBI Bioproject: PRJNA398141	Open	29093164
+pccar	ProteomeXchange: PXD027182	TARGET: https://www.cancer.gov/ccg/research/genome-sequencing/target; figshare: https://figshare.com/projects/Genomic_landscape_of_childhood_cancer_patient-derived_xenograft_models/38147	Open	37938771
+sysmhc5_cell_line	ProteomeXchange: PXD000394	CCLE: https://depmap.org/portal/	Open	25576301
+hipmhc	ProteomeXchange: PXD017407	GEO: GSE144373	Open	32488085
+PSME	ProteomeXchange: PXD028364,  PXD037365	GEO: GSE201460	Open	37217651
+sysmhc37_cell_line	ProteomeXchange: PXD006939	CCLE: https://depmap.org/portal/	Open	29242379
+meki	ProteomeXchange: PXD029860, PXD029884	GEO: GSE218070	Open	36454758
+sysmhc25_cell_line	ProteomeXchange: PXD022949	CCLE: https://depmap.org/portal/	Open	34391887

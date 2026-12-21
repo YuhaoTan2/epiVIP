@@ -1,0 +1,473 @@
+gene	Category
+ABCB9	Other
+ACE	Other
+ANAPC1	Ubiquitination
+ANAPC10	Ubiquitination
+ANAPC11	Ubiquitination
+ANAPC13	Ubiquitination
+ANAPC2	Ubiquitination
+ANAPC4	Ubiquitination
+ANAPC5	Ubiquitination
+ANAPC7	Ubiquitination
+AP3B1	Trafficking
+AP3D1	Trafficking
+AREL1	Ubiquitination
+ARIH2	Ubiquitination
+ARL8B	Trafficking
+ASB1	Ubiquitination
+ASB10	Ubiquitination
+ASB11	Ubiquitination
+ASB12	Ubiquitination
+ASB13	Ubiquitination
+ASB14	Ubiquitination
+ASB15	Ubiquitination
+ASB16	Ubiquitination
+ASB17	Ubiquitination
+ASB18	Ubiquitination
+ASB2	Ubiquitination
+ASB3	Ubiquitination
+ASB4	Ubiquitination
+ASB5	Ubiquitination
+ASB6	Ubiquitination
+ASB7	Ubiquitination
+ASB8	Ubiquitination
+ASB9	Ubiquitination
+ATG14	Trafficking
+ATG5	Trafficking
+ATG7	Trafficking
+B2M	pMHC assembly
+BCAP31	Trafficking
+BECN1	Trafficking
+BLMH	Other
+BTBD1	Ubiquitination
+BTBD6	Ubiquitination
+BTK	Immune signaling
+BTRC	Ubiquitination
+CALR	pMHC assembly
+CANX	pMHC assembly
+CBLB	Ubiquitination
+CBLL2	Ubiquitination
+CCL19	Immune signaling
+CCL21	Immune signaling
+CCNF	Ubiquitination
+CCR7	Immune signaling
+CD14	Trafficking
+CD1A	pMHC assembly
+CD1B	pMHC assembly
+CD1C	pMHC assembly
+CD1D	pMHC assembly
+CD1E	pMHC assembly
+CD207	Trafficking
+CD209	Trafficking
+CD36	Trafficking
+CD68	Trafficking
+CD74	pMHC assembly
+CD8A	Immune signaling
+CDC16	Ubiquitination
+CDC20	Ubiquitination
+CDC23	Ubiquitination
+CDC26	Ubiquitination
+CDC27	Ubiquitination
+CDC34	Ubiquitination
+CHUK	Immune signaling
+CLEC4A	Trafficking
+CLEC4M	Trafficking
+CTSD	Trafficking
+CTSE	Trafficking
+CTSF	Trafficking
+CTSH	Trafficking
+CTSL	Trafficking
+CTSS	Trafficking
+CTSV	Trafficking
+CUL1	Ubiquitination
+CUL2	Ubiquitination
+CUL3	Ubiquitination
+CUL5	Ubiquitination
+CUL7	Ubiquitination
+CYBA	Immune signaling
+CYBB	Immune signaling
+DCAF1	Ubiquitination
+DET1	Ubiquitination
+DNM2	Trafficking
+DTX3L	Ubiquitination
+DZIP3	Ubiquitination
+ELOB	Ubiquitination
+ELOC	Ubiquitination
+ERAP1	pMHC assembly
+ERAP2	pMHC assembly
+EXT1	Other
+FBXL12	Ubiquitination
+FBXL13	Ubiquitination
+FBXL14	Ubiquitination
+FBXL15	Ubiquitination
+FBXL16	Ubiquitination
+FBXL18	Ubiquitination
+FBXL19	Ubiquitination
+FBXL20	Ubiquitination
+FBXL22	Ubiquitination
+FBXL3	Ubiquitination
+FBXL4	Ubiquitination
+FBXL5	Ubiquitination
+FBXL7	Ubiquitination
+FBXL8	Ubiquitination
+FBXO10	Ubiquitination
+FBXO11	Ubiquitination
+FBXO15	Ubiquitination
+FBXO17	Ubiquitination
+FBXO2	Ubiquitination
+FBXO21	Ubiquitination
+FBXO22	Ubiquitination
+FBXO27	Ubiquitination
+FBXO30	Ubiquitination
+FBXO31	Ubiquitination
+FBXO32	Ubiquitination
+FBXO4	Ubiquitination
+FBXO40	Ubiquitination
+FBXO41	Ubiquitination
+FBXO44	Ubiquitination
+FBXO6	Ubiquitination
+FBXO7	Ubiquitination
+FBXO9	Ubiquitination
+FBXW10	Ubiquitination
+FBXW11	Ubiquitination
+FBXW12	Ubiquitination
+FBXW2	Ubiquitination
+FBXW4	Ubiquitination
+FBXW5	Ubiquitination
+FBXW7	Ubiquitination
+FBXW8	Ubiquitination
+FBXW9	Ubiquitination
+FCER1G	Trafficking
+FCER2	Trafficking
+FCGR1A	Trafficking
+FCGR2B	Trafficking
+FGA	Other
+FGB	Other
+FGG	Other
+FGL2	Other
+FZR1	Ubiquitination
+GAN	Ubiquitination
+GBA1	Trafficking
+GLMN	Ubiquitination
+HACE1	Ubiquitination
+HECTD1	Ubiquitination
+HECTD2	Ubiquitination
+HECTD3	Ubiquitination
+HECW2	Ubiquitination
+HERC1	Ubiquitination
+HERC2	Ubiquitination
+HERC3	Ubiquitination
+HERC4	Ubiquitination
+HERC5	Ubiquitination
+HERC6	Ubiquitination
+HFE	Immune signaling
+HLA-A	pMHC assembly
+HLA-B	pMHC assembly
+HLA-C	pMHC assembly
+HLA-DMA	pMHC assembly
+HLA-DMB	pMHC assembly
+HLA-DOA	pMHC assembly
+HLA-DOB	pMHC assembly
+HLA-DPA1	pMHC assembly
+HLA-DPB1	pMHC assembly
+HLA-DQA1	pMHC assembly
+HLA-DQA2	pMHC assembly
+HLA-DQB1	pMHC assembly
+HLA-DQB2	pMHC assembly
+HLA-DRA	pMHC assembly
+HLA-DRB1	pMHC assembly
+HLA-DRB5	pMHC assembly
+HLA-E	pMHC assembly
+HLA-F	pMHC assembly
+HLA-G	pMHC assembly
+HMGB1	Immune signaling
+HSPA5	Trafficking
+HUWE1	Ubiquitination
+ICAM1	Other
+IDE	pMHC assembly
+IFI30	Immune signaling
+IKBKB	Immune signaling
+IKBKG	Immune signaling
+ITCH	Ubiquitination
+ITGAV	Other
+ITGB5	Other
+KBTBD13	Ubiquitination
+KBTBD6	Ubiquitination
+KBTBD7	Ubiquitination
+KBTBD8	Ubiquitination
+KCTD6	Ubiquitination
+KCTD7	Ubiquitination
+KDM5D	Other
+KEAP1	Other
+KLHL11	Ubiquitination
+KLHL13	Ubiquitination
+KLHL2	Ubiquitination
+KLHL20	Ubiquitination
+KLHL21	Ubiquitination
+KLHL22	Ubiquitination
+KLHL25	Ubiquitination
+KLHL3	Ubiquitination
+KLHL41	Ubiquitination
+KLHL42	Ubiquitination
+KLHL5	Ubiquitination
+KLHL9	Ubiquitination
+LGMN	Trafficking
+LILRB2	Immune signaling
+LMO7	Immune signaling
+LNPEP	pMHC assembly
+LNX1	Ubiquitination
+LONRF1	Other
+LRR1	Ubiquitination
+LRRC41	Ubiquitination
+LRSAM1	Ubiquitination
+LTN1	Ubiquitination
+LY96	Immune signaling
+MARCHF1	Ubiquitination
+MARCHF8	Ubiquitination
+MEX3C	Ubiquitination
+MFSD6	Other
+MGRN1	Ubiquitination
+MIB2	Ubiquitination
+MICA	Immune signaling
+MICB	Immune signaling
+MKRN1	Ubiquitination
+MR1	pMHC assembly
+MRC2	Trafficking
+MYD88	Immune signaling
+MYLIP	Ubiquitination
+NCF1	Immune signaling
+NCF2	Immune signaling
+NCF4	Immune signaling
+NEDD4	Ubiquitination
+NEDD4L	Ubiquitination
+NOD1	Immune signaling
+NOD2	Immune signaling
+NPEPPS	pMHC assembly
+PDIA3	pMHC assembly
+PIK3C3	Trafficking
+PIK3R4	Trafficking
+PIKFYVE	Immune signaling
+PJA1	Ubiquitination
+PJA2	Ubiquitination
+PRKN	Ubiquitination
+PSMA1	Proteasome
+PSMA2	Proteasome
+PSMA3	Proteasome
+PSMA4	Proteasome
+PSMA5	Proteasome
+PSMA6	Proteasome
+PSMA7	Proteasome
+PSMA8	Proteasome
+PSMB1	Proteasome
+PSMB10	Proteasome
+PSMB11	Proteasome
+PSMB2	Proteasome
+PSMB3	Proteasome
+PSMB4	Proteasome
+PSMB5	Proteasome
+PSMB6	Proteasome
+PSMB7	Proteasome
+PSMB8	Proteasome
+PSMB9	Proteasome
+PSMC1	Proteasome
+PSMC2	Proteasome
+PSMC3	Proteasome
+PSMC4	Proteasome
+PSMC5	Proteasome
+PSMC6	Proteasome
+PSMD1	Proteasome
+PSMD10	Proteasome
+PSMD11	Proteasome
+PSMD12	Proteasome
+PSMD13	Proteasome
+PSMD14	Proteasome
+PSMD2	Proteasome
+PSMD3	Proteasome
+PSMD4	Proteasome
+PSMD5	Proteasome
+PSMD6	Proteasome
+PSMD7	Proteasome
+PSMD8	Proteasome
+PSMD9	Proteasome
+PSME1	Proteasome
+PSME2	Proteasome
+PSME3	Proteasome
+PSME4	Proteasome
+PSMF1	Proteasome
+PYCARD	Immune signaling
+RAB10	Trafficking
+RAB27A	Trafficking
+RAB32	Trafficking
+RAB33A	Trafficking
+RAB34	Trafficking
+RAB35	Trafficking
+RAB3B	Trafficking
+RAB3C	Trafficking
+RAB4A	Trafficking
+RAB5B	Trafficking
+RAB6A	Trafficking
+RAB8B	Trafficking
+RAET1E	Immune signaling
+RAET1G	Immune signaling
+RAET1L	Immune signaling
+RBBP6	Ubiquitination
+RBCK1	Ubiquitination
+RBX1	Ubiquitination
+RCHY1	Ubiquitination
+RELB	Immune signaling
+RFTN1	Immune signaling
+RLIM	Ubiquitination
+RNF111	Ubiquitination
+RNF114	Ubiquitination
+RNF115	Ubiquitination
+RNF123	Ubiquitination
+RNF126	Ubiquitination
+RNF130	Ubiquitination
+RNF138	Ubiquitination
+RNF14	Ubiquitination
+RNF144B	Ubiquitination
+RNF182	Ubiquitination
+RNF19A	Ubiquitination
+RNF19B	Ubiquitination
+RNF213	Ubiquitination
+RNF217	Ubiquitination
+RNF220	Ubiquitination
+RNF25	Ubiquitination
+RNF34	Ubiquitination
+RNF4	Ubiquitination
+RNF41	Ubiquitination
+RNF6	Ubiquitination
+RNF7	Ubiquitination
+RPN1	Trafficking
+RPN2	Trafficking
+RPS27A	Ubiquitination
+S100A1	Other
+S100A8	Other
+S100A9	Other
+SAR1B	Trafficking
+SEC13	Trafficking
+SEC22B	Trafficking
+SEC23A	Trafficking
+SEC24A	Trafficking
+SEC24B	Trafficking
+SEC24C	Trafficking
+SEC24D	Trafficking
+SEC31A	Trafficking
+SEC61A1	Trafficking
+SEC61A2	Trafficking
+SEC61B	Trafficking
+SEC61G	Trafficking
+SEM1	Proteasome
+SH3RF1	Ubiquitination
+SIAH1	Ubiquitination
+SIAH2	Ubiquitination
+SKP1	Ubiquitination
+SKP2	Ubiquitination
+SLC11A1	Other
+SMURF1	Ubiquitination
+SMURF2	Ubiquitination
+SNAP23	Trafficking
+SOCS1	Ubiquitination
+SOCS3	Ubiquitination
+SPSB1	Ubiquitination
+SPSB2	Ubiquitination
+SPSB4	Ubiquitination
+STUB1	Ubiquitination
+STX4	Trafficking
+TAP1	pMHC assembly
+TAP2	pMHC assembly
+TAPBP	pMHC assembly
+TAPBPL	pMHC assembly
+THBS1	Other
+THOP1	pMHC assembly
+TIRAP	Immune signaling
+TLR1	Immune signaling
+TLR2	Immune signaling
+TLR4	Immune signaling
+TLR6	Immune signaling
+TPP2	pMHC assembly
+TRAF6	Ubiquitination
+TRAF7	Ubiquitination
+TRAIP	Ubiquitination
+TREM2	Other
+TREX1	Immune signaling
+TRIM11	Ubiquitination
+TRIM21	Ubiquitination
+TRIM32	Ubiquitination
+TRIM36	Ubiquitination
+TRIM37	Ubiquitination
+TRIM39	Ubiquitination
+TRIM4	Ubiquitination
+TRIM41	Ubiquitination
+TRIM50	Ubiquitination
+TRIM63	Ubiquitination
+TRIM69	Ubiquitination
+TRIM71	Ubiquitination
+TRIM9	Ubiquitination
+TRIP12	Ubiquitination
+UBA1	Ubiquitination
+UBA3	Ubiquitination
+UBA5	Ubiquitination
+UBA52	Ubiquitination
+UBA6	Ubiquitination
+UBA7	Ubiquitination
+UBAC1	Ubiquitination
+UBB	Ubiquitination
+UBC	Ubiquitination
+UBE2A	Ubiquitination
+UBE2B	Ubiquitination
+UBE2C	Ubiquitination
+UBE2D1	Ubiquitination
+UBE2D2	Ubiquitination
+UBE2D3	Ubiquitination
+UBE2D4	Ubiquitination
+UBE2E1	Ubiquitination
+UBE2E2	Ubiquitination
+UBE2E3	Ubiquitination
+UBE2F	Ubiquitination
+UBE2G1	Ubiquitination
+UBE2G2	Ubiquitination
+UBE2H	Ubiquitination
+UBE2J1	Ubiquitination
+UBE2J2	Ubiquitination
+UBE2K	Ubiquitination
+UBE2L3	Ubiquitination
+UBE2L6	Ubiquitination
+UBE2M	Ubiquitination
+UBE2N	Ubiquitination
+UBE2O	Ubiquitination
+UBE2Q1	Ubiquitination
+UBE2Q2	Ubiquitination
+UBE2R2	Ubiquitination
+UBE2S	Ubiquitination
+UBE2U	Ubiquitination
+UBE2V1	Ubiquitination
+UBE2V2	Ubiquitination
+UBE2W	Ubiquitination
+UBE2Z	Ubiquitination
+UBE3A	Ubiquitination
+UBE3B	Ubiquitination
+UBE3C	Ubiquitination
+UBE3D	Ubiquitination
+UBE4A	Ubiquitination
+UBOX5	Ubiquitination
+UBR1	Ubiquitination
+UBR2	Ubiquitination
+UBR4	Ubiquitination
+UFL1	Ubiquitination
+ULBP1	Immune signaling
+ULBP2	Immune signaling
+ULBP3	Immune signaling
+UNC93B1	Immune signaling
+UNKL	Ubiquitination
+VAMP3	Trafficking
+VAMP8	Trafficking
+VHL	Other
+WAS	Immune signaling
+WDFY4	Trafficking
+WSB1	Ubiquitination
+WWP1	Ubiquitination
+YTHDF1	Immune signaling
+ZBTB16	Immune signaling
+ZNRF1	Ubiquitination
+ZNRF2	Ubiquitination
