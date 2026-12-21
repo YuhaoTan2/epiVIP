@@ -37,8 +37,6 @@ def profiles(root):
                 continue
             if test == "independent_test2" and row.Sample_type != "Cell_line":
                 continue
-            if cohort == "pccar" and row.Sample == "NB-EBC1":
-                continue  # The original benchmark omits this second neuroblastoma cell line.
             filename = f"{row.Sample}_peptides_{suffix}.tsv"
             yield (test, cohort, filename if suffix == "fp" else row.Sample, split,
                    row.Sample_type, directory / "processed" / filename)

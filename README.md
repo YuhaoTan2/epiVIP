@@ -191,7 +191,7 @@ https://doi.org/10.5281/zenodo.25466642
 Extract the training and test archive into `data/training/`.
 
 ```bash
-unzip epiVIP_training.zip -d data
+unzip epivip_training.zip -d data
 mv data/training_open_access data/training
 ```
 

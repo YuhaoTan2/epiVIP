@@ -1,6 +1,6 @@
 # Reproduce the figures
 
-Run the commands from the repository root. Set up the [epiVIP environment](../README.md#environment-setup). Download `epiVIP_training.zip` from the [Zenodo deposit](https://zenodo.org/records/25466642). Download the additional source archives named in the relevant figure sections from the same deposit.
+Run the commands from the repository root. Set up the [epiVIP environment](../README.md#environment-setup). Download `epivip_training.zip` from the [Zenodo deposit](https://zenodo.org/records/25466642). Download the additional source archives named in the relevant figure sections from the same deposit.
 
 Unpack the Zenodo cohort data after installing the dependencies from the main README.
 
@@ -8,7 +8,7 @@ Unpack the Zenodo cohort data after installing the dependencies from the main RE
 SOURCE="$PWD/../epivip-inputs"
 OUT="$PWD/../epivip-figures"
 mkdir -p "$SOURCE"
-unzip epiVIP_training.zip -d "$SOURCE"
+unzip epivip_training.zip -d "$SOURCE"
 mv "$SOURCE/training_open_access" "$SOURCE/data"
 ```
 
@@ -255,7 +255,7 @@ python -m figures.reproduce checkpoint-blockade checkpoint-enrichment checkpoint
 
 ## Figure 7 and Supplementary Figure 10 computational panels
 
-For Figure 7b and Supplementary Figure 10c, download `HCT116_filtered_dual_guide_cells.h5ad` from [Figshare](https://doi.org/10.25452/figshare.plus.29190726) to `$SOURCE/hct116/`. Use the HCT116 peptide/HLA measurements in `$SOURCE/data/sysmhc5_cell_line/processed/HCT116_peptides_fp.tsv` and the 72 paired EDGE immunopeptidomics and RNA profiles under `$SOURCE/data/EDGE/` from `epiVIP_training.zip`. The repository includes the EDGE-trained median and MAD intensity calibration model (`model/edge_intensity_calibration.npz`).
+For Figure 7b and Supplementary Figure 10c, download `HCT116_filtered_dual_guide_cells.h5ad` from [Figshare](https://doi.org/10.25452/figshare.plus.29190726) to `$SOURCE/hct116/`. Use the HCT116 peptide/HLA measurements in `$SOURCE/data/sysmhc5_cell_line/processed/HCT116_peptides_fp.tsv` and the 72 paired EDGE immunopeptidomics and RNA profiles under `$SOURCE/data/EDGE/` from `epivip_training.zip`. The repository includes the EDGE-trained median and MAD intensity calibration model (`model/edge_intensity_calibration.npz`).
 
 Run the workflow to aggregate RNA expression by condition, predict HCT116 peptide abundance with epiVIP, estimate median and MAD intensities, and rescale the abundance percentiles. The workflow also refits the EDGE calibration models during bootstrap resampling and generates the HCT116 embedding and peptide-change panels. Run it on a machine with sufficient storage and memory for the H5AD file.
 

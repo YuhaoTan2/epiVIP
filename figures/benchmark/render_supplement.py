@@ -33,7 +33,8 @@ def heatmaps(inputs, output):
       for j,m in enumerate(mids):
        v=vals[i,j];s=f'{0 if abs(v)<.005 else v:.2f}';ax.text(j,i,s,ha='center',va='center',fontsize=7,color='white' if abs(v)>.32 else '#172733');numeric.append(dict(family=family,group=g,method=m,mean=float(v),label=s))
      counts=[lookup[family,g,'epiVIP'] for g in groups]
-     ax.set_yticks(range(len(groups)),[f"{g}\nN={r['N_biological_samples']}; {int(r['pMHCs']):,} pMHCs" for g,r in zip(groups,counts)],fontsize=7)
+     count_field = "N_profiles" if family in ("acquisition", "quartile") else "N_biological_samples"
+     ax.set_yticks(range(len(groups)),[f"{g}\nN={r[count_field]}; {int(r['pMHCs']):,} pMHCs" for g,r in zip(groups,counts)],fontsize=7)
      if family=='quartile':ax.set_xticks(range(8),[x.replace('HLAthena MSiCE','HLAthena\nMSiCE').replace('MHCflurry presentation','MHCflurry\npresentation').replace('NetMHCpan ','NetMHCpan\n').replace('BigMHC EL','BigMHC\nEL') for x in mlabels],rotation=42,ha='right',fontsize=7)
      else:ax.set_xticks([])
      ax.tick_params(length=0,pad=3)

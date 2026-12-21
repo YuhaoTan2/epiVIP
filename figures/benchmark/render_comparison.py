@@ -18,7 +18,7 @@ LABELS=['epiVIP','Expression','NetMHCpan EL','NetMHCpan BA','BigMHC EL','MHCflur
 SHORT=['epiVIP','Expression','NetMHCpan\nEL','NetMHCpan\nBA','BigMHC\nEL','MHCflurry','HLAthena\nMSiCE','Linear']
 COLORS=['#F1957E','#727CA3','#00A59D','#37657A','#A482B5','#B9953B','#7E9147','#9ED9E7']
 TESTS=['test','independent_test1','independent_test2']
-TITLES=['Test-1 (Cross-sample)\n(17 samples, 3 cell lines)','Test-2 (Cross-cohort)\n(18 samples)','Test-3 (Cross-technology)\n(6 cell lines)']
+TITLES=['Test-1 (Cross-sample)\n(17 samples, 4 cell lines)','Test-2 (Cross-cohort)\n(18 samples)','Test-3 (Cross-technology)\n(6 cell lines)']
 def boxes(ax,values,position,width,color):
     result=ax.boxplot(values,positions=[position],widths=width,patch_artist=True,manage_ticks=False,showfliers=False,
                      boxprops={'facecolor':color,'edgecolor':color,'alpha':.60},

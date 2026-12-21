@@ -74,7 +74,8 @@ def prepare(root, output):
     write_table(output, metrics, "benchmark_metrics.tsv.gz")
     data = pd.DataFrame(strata, columns=["family", "group", "Method", "identity", "n", "value"])
     aggregate = data.groupby(["family","group","Method"], as_index=False).agg(
-        mean=("value","mean"), N_biological_samples=("identity","nunique"), pMHCs=("n","sum"))
+        mean=("value","mean"), N_biological_samples=("identity","nunique"),
+        N_profiles=("n","size"), pMHCs=("n","sum"))
     aggregate["display"] = ~aggregate.family.isin(["hla","tissue"]) | aggregate.N_biological_samples.ge(4)
     aggregate.insert(0,"universe",UNIVERSE)
     write_table(output, aggregate, "benchmark_strata.tsv")

@@ -41,7 +41,7 @@ def resource(root, output):
                 }
                 for label, value in coefficient.items():
                     correlation.append((len(samples), label, value))
-    assert len(samples) == 365
+    assert len(samples) == 364
     counts = pd.DataFrame(samples, columns=["dataset", "sample_type", "tissue", "split", "post_HLAG_filter"])
     counts = counts.groupby(["sample_type", "tissue", "split"], as_index=False).agg(
         peptide_observations=("post_HLAG_filter", "sum"), sample_profiles=("dataset", "size"))
